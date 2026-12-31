@@ -82,8 +82,6 @@ header{
     object-fit:cover;
     border-radius:50%;
     border:1px solid #222;
-    image-rendering:-webkit-optimize-contrast;
-    image-rendering:crisp-edges;
 }
 
 /* ==========================================================
